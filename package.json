@@ -1,7 +1,7 @@
 {
 	"name": "miguelrios.dev",
 	"homepage": "https://miguelrios.dev",
-	"packageManager": "pnpm@12.29.0",
+	"packageManager": "pnpm@12.30.1",
 	"engines": {
 		"node": ">=26.15.0"
 	},
@@ -16,7 +16,7 @@
 	"dependencies": {
 		"axios": "^1.22.0",
 		"classnames": "^2.5.1",
-		"next": "16.5.1",
+		"next": "16.5.3",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
 		"react-icons": "^5.7.0",
@@ -27,7 +27,7 @@
 		"@miguelriosoliveira/shared-configs": "github:miguelriosoliveira/shared-configs",
 		"@tailwindcss/postcss": "^4.3.5",
 		"@types/node": "^26.6.12",
-		"@types/react": "^19.3.3",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
 		"husky": "^9.1.7",
 		"postcss": "^8.5.35",
